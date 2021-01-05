@@ -11,5 +11,5 @@ After this, simply do a `make -jXXX` where XXX is the number of threads you wish
 
 ## Options
 
-See [this](https://github.com/SwagSoftware/Kisak-Strike/blob/master/kisak-strike-build-options.cmake) file for up to date various options.
+See [this](https://github.com/SwagSoftware/Kisak-Strike/blob/master/kisak-strike-build-options.cmake) file for up-to-date options choices.
 
