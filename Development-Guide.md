@@ -3,6 +3,8 @@ Developing Kisak-Strike is easy and fun. With full CMake integration: code highl
 ### CLion 2020 or newer
 Kisak-Strike was made specifically with CLion IDE integration in mind. It is closed-source software, however it has a 30 day free-trial and is bundled with the required Java making it easy to download and instantly run.
 
+** Gamer Tip: If you ever experience lag or want to prevent it, Go to Help->Change Memory Settings in the top-bar. Change it to something higher **
+
 A possible alternative could be QtCreator if you can't stand running something closed-source - However it is definitely not as good.
 
 ### GCC
