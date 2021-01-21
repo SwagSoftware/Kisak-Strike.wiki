@@ -1,5 +1,5 @@
 ## How to build
-You will want to do your builds in the cmake-build folder.
+You will want to do your builds in the `cmake-build` folder.
 
 Specify various options with the -D flag (example below)
 ```
