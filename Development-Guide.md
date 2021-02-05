@@ -16,3 +16,7 @@ https://github.com/apitrace/apitrace - This is the only decent tool for OpenGL d
 ### idafree
 https://www.hex-rays.com/products/ida/support/download_freeware/ - Useful for seeing exactly what instructions the compiler generated and also to reverse engineer the retail game. The free version only lacks IdaPython and Debugging from what I can tell and of course there is no hexrays bundled. Keep in mind any monetization is prohibited with the free version. One more thing, don't run this software on any company network, they will detect your IP range as business-class and ask for compensation.
 
+
+### Profiling
+Tracy profiler support has been enabled. Build your game with `USE_TRACY` and build the Tracy Server(a Graphical program) in `/thirdparty/tracy*/profiler/build/unix`.
+
